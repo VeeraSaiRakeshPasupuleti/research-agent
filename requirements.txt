@@ -1,0 +1,8 @@
+langchain-tavily
+python-dotenv
+langchain
+langgraph
+langchain-groq
+fastapi
+langchain-community
+streamlit
